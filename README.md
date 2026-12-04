@@ -11,9 +11,9 @@
 
 ## Giới thiệu / About
 
-Sinh viên Công nghệ thông tin (lớp CNTT1, K24) tại [Tên trường], Hà Nội, dự kiến tốt nghiệp [năm]. Mình hứng thú với phân tích nghiệp vụ và thiết kế hệ thống — cách một yêu cầu mơ hồ được làm rõ, mô hình hóa rồi chuyển thành sản phẩm chạy được. Ngoài giờ học, mình làm dự án cá nhân với Java/Spring Boot và React để luyện cả tư duy nghiệp vụ lẫn kỹ thuật.
+Sinh viên Công nghệ thông tin tại Học viện Công nghệ Bưu chính Viễn thông, Hà Nội. Mình hứng thú với phân tích nghiệp vụ và thiết kế hệ thống — cách một yêu cầu mơ hồ được làm rõ, mô hình hóa rồi chuyển thành sản phẩm chạy được. Ngoài giờ học, mình làm dự án cá nhân với Java/Spring Boot và React để luyện cả tư duy nghiệp vụ lẫn kỹ thuật.
 
-*IT student (class CNTT1, cohort K24) at [Tên trường], Hanoi, expected to graduate in [năm]. I am interested in business analysis and systems design — how a vague requirement gets clarified, modelled and turned into a working product. Outside class, I build personal projects with Java/Spring Boot and React to practise both business thinking and engineering.*
+*IT student at Posts and Telecommunications Institute of Technology, Hanoi. I am interested in business analysis and systems design — how a vague requirement gets clarified, modelled and turned into a working product. Outside class, I build personal projects with Java/Spring Boot and React to practise both business thinking and engineering.*
 
 ## 🛠️ Tech Stack
 
@@ -57,7 +57,6 @@ Sinh viên Công nghệ thông tin (lớp CNTT1, K24) tại [Tên trường], H�
 
 ## 📫 Liên hệ / Contact
 
-- 📧 [your.email@example.com](mailto:your.email@example.com)
-- 📱 +84 xxx xxx xxx
-- 💼 [linkedin.com/in/...](https://linkedin.com/in/)
+- 📧 [vanle9540@gmail.com](mailto:vanle9540@gmail.com)
+- 📱 +84329325058
 - 🐙 [github.com/LeeAnhs06](https://github.com/LeeAnhs06)
