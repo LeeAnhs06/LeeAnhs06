@@ -9,7 +9,7 @@
   Cách đăng: tạo repo public tên "LeeAnhs06" -> thêm file này với tên README.md -> commit.
 -->
 
-## 👋 Giới thiệu / About
+## Giới thiệu / About
 
 Sinh viên Công nghệ thông tin (lớp CNTT1, K24) tại [Tên trường], Hà Nội, dự kiến tốt nghiệp [năm]. Mình hứng thú với phân tích nghiệp vụ và thiết kế hệ thống — cách một yêu cầu mơ hồ được làm rõ, mô hình hóa rồi chuyển thành sản phẩm chạy được. Ngoài giờ học, mình làm dự án cá nhân với Java/Spring Boot và React để luyện cả tư duy nghiệp vụ lẫn kỹ thuật.
 
